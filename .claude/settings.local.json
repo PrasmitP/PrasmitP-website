@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --eslint --app --no-src-dir --no-tailwind --import-alias \"@/*\" --use-npm)",
+      "Bash(npx create-next-app@latest . --typescript --eslint --app --no-src-dir --no-tailwind --import-alias \"@/*\" --use-npm --name prasmit-portfolio)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/next/package.json'\\).version\\)\")",
+      "Bash(ls \"C:\\\\Users\\\\prasm\\\\OneDrive\\\\Desktop\\\\Projects\\\\\")",
+      "Bash(npx tsc *)"
+    ]
+  }
+}

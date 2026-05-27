@@ -1,0 +1,164 @@
+.goldLabel {
+  color: var(--gold) !important;
+}
+
+/* Stats */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 48px;
+}
+
+.statCard {
+  background: var(--card);
+  border: 1px solid rgba(240, 180, 41, 0.15);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 22px 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.statCard:hover {
+  transform: translateY(-2px);
+  border-color: rgba(240, 180, 41, 0.3);
+}
+
+.statValue {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--gold);
+  letter-spacing: -0.02em;
+}
+
+.statLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.statSub {
+  font-size: 11px;
+  font-family: var(--mono);
+  color: var(--muted);
+}
+
+/* Story */
+.story {
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 700px;
+}
+
+.storyBlock {}
+
+.storyTitle {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+  padding-left: 14px;
+  border-left: 3px solid var(--gold);
+}
+
+.storyBlock p {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.85;
+}
+
+.storyBlock strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Profile */
+.profileSection {
+  margin-top: 60px;
+}
+
+.profileTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  letter-spacing: -0.01em;
+}
+
+.profileCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: var(--card);
+  border: 1px solid rgba(240, 180, 41, 0.2);
+  border-radius: 12px;
+  padding: 20px 24px;
+  max-width: 420px;
+  text-decoration: none;
+  transition: border-color var(--transition), background var(--transition), transform var(--transition);
+}
+
+.profileCard:hover {
+  border-color: rgba(240, 180, 41, 0.45);
+  background: rgba(240, 180, 41, 0.04);
+  transform: translateY(-2px);
+}
+
+.profileCard:hover .profileArrow {
+  transform: translate(2px, -2px);
+  color: var(--gold);
+}
+
+.profileLeft {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.profileIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--gold-dim);
+  border: 1px solid rgba(240, 180, 41, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.profileName {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.profileSite {
+  font-size: 12px;
+  color: var(--muted);
+  font-family: var(--mono);
+}
+
+.profileArrow {
+  color: var(--border);
+  transition: transform var(--transition), color var(--transition);
+}
+
+@media (max-width: 768px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
