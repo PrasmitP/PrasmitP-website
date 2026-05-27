@@ -7,7 +7,8 @@
       "Bash(npm install *)",
       "Bash(node -e \"console.log\\(require\\('./node_modules/next/package.json'\\).version\\)\")",
       "Bash(ls \"C:\\\\Users\\\\prasm\\\\OneDrive\\\\Desktop\\\\Projects\\\\\")",
-      "Bash(npx tsc *)"
+      "Bash(npx tsc *)",
+      "WebSearch"
     ]
   }
 }
