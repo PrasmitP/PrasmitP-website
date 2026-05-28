@@ -11,7 +11,7 @@ interface Particle {
   r: number
 }
 
-const ACCENT_RGB = '77, 168, 255'
+const ACCENT_RGB = '6, 182, 212'
 const MAX_DIST = 140
 const COUNT = 70
 

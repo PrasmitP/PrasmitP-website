@@ -26,7 +26,7 @@ export default function AboutPage() {
         </p>
 
         {/* Bio */}
-        <div className={styles.bio}>
+        <div className={styles.bio} data-reveal>
           <p>
             I&apos;m <strong>Prasmit Pokhrel</strong>, a Computer Science graduate from{' '}
             <strong>Oklahoma Christian University</strong> (May 2026), based in Aldie, VA.
@@ -48,7 +48,7 @@ export default function AboutPage() {
         </div>
 
         {/* Education */}
-        <div className={styles.sectionBlock}>
+        <div className={styles.sectionBlock} data-reveal style={{ transitionDelay: '80ms' }}>
           <h2 className={styles.blockTitle}>Education</h2>
           <div className={styles.eduCard}>
             <div className={styles.eduLeft}>
@@ -67,7 +67,7 @@ export default function AboutPage() {
         </div>
 
         {/* Coursework */}
-        <div className={styles.sectionBlock}>
+        <div className={styles.sectionBlock} data-reveal style={{ transitionDelay: '160ms' }}>
           <h2 className={styles.blockTitle}>Relevant Coursework</h2>
           <div className={styles.chips}>
             {coursework.map((c) => (
@@ -77,7 +77,7 @@ export default function AboutPage() {
         </div>
 
         {/* Languages */}
-        <div className={styles.sectionBlock}>
+        <div className={styles.sectionBlock} data-reveal style={{ transitionDelay: '240ms' }}>
           <h2 className={styles.blockTitle}>Languages</h2>
           <div className={styles.langs}>
             {languages.map((l) => (
@@ -90,7 +90,7 @@ export default function AboutPage() {
         </div>
 
         {/* Esports callout */}
-        <Link href="/esports" className={styles.esportsCallout}>
+        <Link href="/esports" className={styles.esportsCallout} data-reveal style={{ transitionDelay: '320ms' }}>
           <div className={styles.calloutContent}>
             <div className={styles.calloutBadge}>Esports</div>
             <div className={styles.calloutText}>

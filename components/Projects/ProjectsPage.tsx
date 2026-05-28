@@ -13,7 +13,7 @@ export default function ProjectsPage() {
 
         <div className={styles.list}>
           {projects.map((project, i) => (
-            <article key={project.title} className={styles.card}>
+            <article key={project.title} className={styles.card} data-reveal style={{ transitionDelay: `${i * 120}ms` }}>
               <div className={styles.cardAccent} style={{ background: project.accent }} />
               <div className={styles.cardInner}>
                 <div className={styles.cardHeader}>

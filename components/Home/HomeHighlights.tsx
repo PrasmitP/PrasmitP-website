@@ -44,8 +44,8 @@ export default function HomeHighlights() {
   return (
     <section id="highlights" className={styles.section}>
       <div className={styles.grid}>
-        {highlights.map((h) => (
-          <Link key={h.label} href={h.href} className={styles.card}>
+        {highlights.map((h, i) => (
+          <Link key={h.label} href={h.href} className={styles.card} data-reveal style={{ transitionDelay: `${i * 100}ms` }}>
             <div className={styles.iconWrap} style={{ color: h.accent, background: `${h.accent}12`, borderColor: `${h.accent}25` }}>
               {h.icon}
             </div>

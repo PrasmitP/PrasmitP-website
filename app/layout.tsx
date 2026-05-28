@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Raleway, Inter } from 'next/font/google'
 import Sidebar from '@/components/Sidebar/Sidebar'
+import RevealObserver from '@/components/RevealObserver/RevealObserver'
 import './globals.css'
 
 const raleway = Raleway({
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Sidebar />
           <main className="main">{children}</main>
         </div>
+        <RevealObserver />
       </body>
     </html>
   )

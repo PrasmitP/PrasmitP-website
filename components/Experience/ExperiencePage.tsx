@@ -12,8 +12,8 @@ export default function ExperiencePage() {
         </p>
 
         <div className={styles.timeline}>
-          {experiences.map((exp) => (
-            <div key={exp.role} className={styles.entry}>
+          {experiences.map((exp, i) => (
+            <div key={exp.role} className={styles.entry} data-reveal style={{ transitionDelay: `${i * 120}ms` }}>
               <div className={styles.entryLeft}>
                 <div className={styles.dot} />
                 <div className={styles.line} />
@@ -45,7 +45,7 @@ export default function ExperiencePage() {
         </div>
 
         {/* Education inline */}
-        <div className={styles.eduSection}>
+        <div className={styles.eduSection} data-reveal>
           <h2 className={styles.eduHeading}>Education</h2>
           <div className={styles.entry}>
             <div className={styles.entryLeft}>

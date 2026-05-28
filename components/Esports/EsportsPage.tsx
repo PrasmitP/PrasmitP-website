@@ -19,8 +19,8 @@ export default function EsportsPage() {
 
         {/* Stats */}
         <div className={styles.statsGrid}>
-          {stats.map((s) => (
-            <div key={s.label} className={styles.statCard}>
+          {stats.map((s, i) => (
+            <div key={s.label} className={styles.statCard} data-reveal style={{ transitionDelay: `${i * 80}ms` }}>
               <span className={styles.statValue}>{s.value}</span>
               <span className={styles.statLabel}>{s.label}</span>
               <span className={styles.statSub}>{s.sub}</span>
@@ -30,7 +30,7 @@ export default function EsportsPage() {
 
         {/* Story */}
         <div className={styles.story}>
-          <div className={styles.storyBlock}>
+          <div className={styles.storyBlock} data-reveal>
             <h2 className={styles.storyTitle}>The Scholarship</h2>
             <p>
               I earned a <strong>full-ride scholarship</strong> — covering full tuition — to compete
@@ -40,7 +40,7 @@ export default function EsportsPage() {
             </p>
           </div>
 
-          <div className={styles.storyBlock}>
+          <div className={styles.storyBlock} data-reveal style={{ transitionDelay: '100ms' }}>
             <h2 className={styles.storyTitle}>Reaching Grandmaster</h2>
             <p>
               On the individual ladder, I peaked <strong>Grandmaster</strong> rank on the North
@@ -50,7 +50,7 @@ export default function EsportsPage() {
             </p>
           </div>
 
-          <div className={styles.storyBlock}>
+          <div className={styles.storyBlock} data-reveal style={{ transitionDelay: '200ms' }}>
             <h2 className={styles.storyTitle}>How It Shapes My Engineering</h2>
             <p>
               Competing at a high level in esports has directly shaped how I approach software
@@ -64,7 +64,7 @@ export default function EsportsPage() {
         </div>
 
         {/* Profile link */}
-        <div className={styles.profileSection}>
+        <div className={styles.profileSection} data-reveal>
           <h2 className={styles.profileTitle}>Career Profile</h2>
           <a
             href="https://lol.fandom.com/wiki/Sawashi"

@@ -34,8 +34,8 @@ export default function SkillsPage() {
         </p>
 
         <div className={styles.grid}>
-          {skillCategories.map((cat) => (
-            <div key={cat.name} className={styles.card} style={{ borderTopColor: cat.accent }}>
+          {skillCategories.map((cat, i) => (
+            <div key={cat.name} className={styles.card} data-reveal style={{ borderTopColor: cat.accent, transitionDelay: `${i * 80}ms` }}>
               <h2 className={styles.catName} style={{ color: cat.accent }}>{cat.name}</h2>
               <div className={styles.skillList}>
                 {cat.skills.map((skill) => (
@@ -50,7 +50,7 @@ export default function SkillsPage() {
         </div>
 
         {/* Soft skills */}
-        <div className={styles.softSection}>
+        <div className={styles.softSection} data-reveal>
           <h2 className={styles.softTitle}>Soft Skills</h2>
           <div className={styles.softPills}>
             {softSkills.map((s) => (
